@@ -12,3 +12,8 @@ __pycache__/
 
 # Resultados temporários
 *.tmp
+
+# Caches de teste e cobertura
+.pytest_cache/
+.coverage
+htmlcov/
